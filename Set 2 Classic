@@ -1,0 +1,57 @@
+#1. Count Digits in a Number: Given num = 45892, find and print how many digits are in it (5). (Hint: You can use a while loop with integer division num = num // 10, or convert num to a string with str(num)—try the while loop method if you want classic interview logic!)
+
+num=int(input("enter a number: "))
+numofdig=0
+while (num):
+  num=num//10
+  numofdig+=1
+print(numofdig)
+
+#2. Reverse a Number: Given num = 1234, reverse the digits so it becomes 4321 using math (% 10 and // 10), not string slicing.
+numb=int(input("Enter a num: "))
+rev=0
+while (numb):
+ dig=numb%10
+ rev=rev*10+dig
+ numb=numb//10
+print(rev)
+
+
+#3. Count Vowels & Consonants: Given word = "Infosys", count and print how many vowels and how many consonants are in it.
+word="Annapurna"
+wor=word.lower()
+vow=0
+cons=0
+for i in wor:
+  if i in ['a','e','i','o','u']:
+    vow+=1
+  else:
+    cons+=1
+print("Vowels = ", +vow," Consonants= ", +cons)
+
+#4. Remove Duplicates from a List: Given nums = [1, 2, 2, 3, 4, 4, 5], create and print a new list without duplicates ([1, 2, 3, 4, 5]) without using set().
+nums = [1, 2, 2, 3, 4, 4, 5]
+news=[]
+for num in nums:
+  if num not in news:
+    news.append(num)
+  else: 
+    continue
+print(news)
+
+
+#5. Prime Number Check
+num = int(input("Enter a number: "))
+if num <= 1:
+    print("Not Prime")
+else:
+    is_prime = True
+    for i in range(2, num):
+        if num % i == 0:
+            is_prime = False
+            break
+
+    if is_prime:
+        print("Prime")
+    else:
+        print("Not Prime")5
